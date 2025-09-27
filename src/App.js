@@ -1,16 +1,16 @@
 
 import './App.css';
-import About from './Components/About';
+// import About from './Components/About';
 import Navbar from './Components/Navbar';
 import TextForms from './Components/TextForms';
 import React, { useState } from 'react';
 import Alert from './Components/Alert';
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-  Link
-} from "react-router-dom";
+// import {
+//   BrowserRouter as Router,
+//   Routes,
+//   Route,
+//   Link
+// } from "react-router-dom";
 
 
 function App() { 
@@ -44,29 +44,23 @@ showAlert("Dark mode has been enabled", "success")
   }
   return (
     <>    
-    <Router>
+    {/* <Router> */}
    <Navbar title="TextUtils" mode={mode} toggleMode={toggleMode}/>
    <Alert alert={alert}/>
    <div className="container my-3">
          
-          <Routes>
-  <Route path="/about" element={<About />} />
-
-  <Route
-  path="/"
-  element={
-    <TextForms 
+          
+  <TextForms 
       showAlert={showAlert} 
       heading="Enter the text to analyse" 
       mode={mode} 
     />
-  }
-/>
-</Routes>
+
        
-         </div>
-        </Router>
    
+  
+        </div>
+        
   
   
 </>
